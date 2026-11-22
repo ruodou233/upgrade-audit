@@ -150,9 +150,8 @@ description: >
 2. 长期记忆：`memory_doc`
 3. 水位：`watermark_file`，每个会话来源单独记一个水位（作者环境按来源分开记在一个状态文件里），确定扫描起点
 4. 编排规范：作者环境另有一份长任务规范（不随包发布），开源版见 https://github.com/ruodou233/agent-orchestration 。
-5. 知识库：`references/ai-knowledge-base.md`（完整审计时核验其头部「时效说明」列出的快变段是否仍成立；认知篇已拆分为 `references/ai-cognition-perspectives.md`，仅供用户阅读，审计不加载）
-6. 审计知识状态：`audit_triage_file`（默认 `references/audit-triage.md`）——**无论完整审计还是定向审查，只要可能生成、修改或引用 Skip/暂存信号，必须先读取本文件**，用于去重与到期判断；到期未处理的限时待办需在报告中升级提醒
-7. 审计对象：Agent 核心文档、`references/*.md`、AgentOps 维护的所有 `skills/*/SKILL.md`、`~/.claude/skills` 本机非 symlink skill、automation prompt/scripts、thin entrypoints；平台/厂商内置 skill 只做清单和触发冲突检查，除非用户指定
+5. 审计知识状态：`audit_triage_file`（默认 `references/audit-triage.md`）——**无论完整审计还是定向审查，只要可能生成、修改或引用 Skip/暂存信号，必须先读取本文件**，用于去重与到期判断；到期未处理的限时待办需在报告中升级提醒
+6. 审计对象：Agent 核心文档、`references/*.md`、AgentOps 维护的所有 `skills/*/SKILL.md`、`~/.claude/skills` 本机非 symlink skill、automation prompt/scripts、thin entrypoints；平台/厂商内置 skill 只做清单和触发冲突检查，除非用户指定
 
 ### 执行步骤
 
