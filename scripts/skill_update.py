@@ -11,7 +11,7 @@ import urllib.request
 
 REPO = "ruodou233/upgrade-audit"
 SKILL = "upgrade-audit"
-LOCAL = "v2026.12.28"
+LOCAL = "v2026.12.28.1"
 TTL = 86400
 
 
